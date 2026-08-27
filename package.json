@@ -1,0 +1,13 @@
+{
+  "name": "zuowen-h5-server",
+  "version": "1.0.0",
+  "description": "作文智能批改 H5 的后端转发服务：OCR（腾讯云/百度手写识别/服务端Tesseract）+ 大模型批改（OpenAI 兼容）",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "node-fetch": "^2.7.0",
+    "tesseract.js": "^5.1.1"
+  }
+}
